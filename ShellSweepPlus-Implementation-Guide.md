@@ -1,4 +1,4 @@
-# Implementation Guide
+# ShellSweepPlus Implementation Guide
 
 ## Implement with Splunk
 
