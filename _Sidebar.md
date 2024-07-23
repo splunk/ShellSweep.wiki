@@ -6,6 +6,8 @@
   * [[API|API]]
   * [[AI Triage|AI-Triage]]
   * [[Agents|Agents]]
+    *[[Windows|Agents#windows]]
+    *[[Linux|Agents#linux]]
     * [[Agent Config|Agent-Config]]
   * [[Docker|ShellSweepX-Docker]]
   * [[Training the Model|Training-the-Model]]
