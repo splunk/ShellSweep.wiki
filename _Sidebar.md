@@ -5,6 +5,7 @@
   * [[Architecture|Architecture]]
   * [[API|API]]
   * [[Agents|Agents]]
+    * [[Agent Config|Agent-Config]]
   * [[Docker|ShellSweepX-Docker]]
   * [[Training the Model|Training-the-Model]]
   * [[Technical]]
