@@ -4,6 +4,7 @@
 * [[ShellSweepX]]
   * [[Architecture|Architecture]]
   * [[API|API]]
+  * [[AI Triage|AI-Triage]]
   * [[Agents|Agents]]
     * [[Agent Config|Agent-Config]]
   * [[Docker|ShellSweepX-Docker]]
