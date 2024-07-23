@@ -10,4 +10,5 @@
   * [[Technical]]
     * [[Analysis Page|Details-‐-Analysis]]
     * [[Agents Page|Details-‐-Agents]]
+    * [[Dashboard Page|Details-‐-Dashboard]]
 
