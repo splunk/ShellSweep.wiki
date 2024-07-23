@@ -2,6 +2,7 @@
 * [[ShellSweep Implementation Guide]]
 * [[ShellSweepPlus Implementation Guide]]
 * [[ShellSweepX]]
+  * [[Start Here - Quick Start Guide|ShellSweepX-‐-Quick-Start]]
   * [[Architecture|Architecture]]
   * [[API|API]]
   * [[AI Triage|AI-Triage]]
