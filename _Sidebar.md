@@ -4,4 +4,5 @@
 * [[ShellSweepX]]
   * [[API|API]]
   * [[Agents|Agents]]
+  * [[Docker|ShellSweepX-Docker]]
   * [[Training the Model|Training-the-Model]]
