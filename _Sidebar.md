@@ -2,6 +2,7 @@
 * [[ShellSweep Implementation Guide]]
 * [[ShellSweepPlus Implementation Guide]]
 * [[ShellSweepX]]
+  * [[Architecture|Architecture]]
   * [[API|API]]
   * [[Agents|Agents]]
   * [[Docker|ShellSweepX-Docker]]
