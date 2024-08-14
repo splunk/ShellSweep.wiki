@@ -17,4 +17,5 @@
     * [[Agents Page|Details-‐-Agents]]
     * [[Dashboard Page|Details-‐-Dashboard]]
     * [[Settings Page|Details-‐-Settings]]
+  * [[Future Updates and Known Issues|Future-Updates-and-Known-Issues]]
 
