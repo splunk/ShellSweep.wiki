@@ -66,11 +66,8 @@ The triage process is initiated from the Analysis page (`analysis.html`):
 1. **API Key Protection**:
    - API keys are stored securely and not exposed to the frontend.
 
-2. **Rate Limiting**:
-   - While not explicitly shown, it's advisable to implement rate limiting to prevent abuse of the AI triage feature.
-
-3. **Caching**:
+2. **Caching**:
    - AI analysis results are stored in the database, allowing for quick retrieval of previously analyzed files.
 
-4. **Selective Triage**:
+3. **Selective Triage**:
    - Users can choose which files to triage, rather than automatically triaging all files, which helps manage API usage and costs.
