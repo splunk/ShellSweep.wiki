@@ -1,5 +1,29 @@
 # Future Updates
 
+## Feedback Loop and Model Optimization
+
+### Current Implementation
+In ShellSweepX, we've opted not to implement a feedback loop, unlike its predecessor ShellSweepML. This decision was based on the current model's robust performance in detecting webshells.
+
+### Rationale
+1. **Model Efficacy**: The existing model demonstrates high accuracy in identifying webshells.
+2. **Acceptable False Positive Rate**: We've determined that the current low rate of false positives is within acceptable limits for operational use.
+
+### Feature Optimization
+During our development process, we conducted extensive testing on feature selection:
+
+- **Initial Testing**: Performed in ShellSweepML
+- **Feature Range**: Experimented with varying numbers of features:
+  - Tested with 10,000 features
+  - Tested with 1,000 features
+  - Settled on 5,000 features as the optimal balance
+
+### Conclusion
+After thorough evaluation, we concluded that 5,000 features provide the best compromise between model accuracy and computational efficiency. This configuration offers robust webshell detection capabilities without the immediate need for a feedback loop mechanism.
+
+### Future Considerations
+While not currently implemented, we remain open to introducing a feedback loop in future versions if user experiences and evolving threat landscapes indicate a need for continuous model refinement.
+
 ## Search the Content of Web Shells
 
 ### Current Status
